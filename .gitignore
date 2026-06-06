@@ -1,0 +1,36 @@
+# Lua compiled files
+*.luac
+
+# LuaRocks (package manager)
+lua_modules/
+.luarocks/
+luarocks.lock
+
+# Luvit
+.luvit/
+
+# Love2D
+*.love
+
+# Torch / Lua ML
+*.t7
+
+# Environment & config
+.env
+.env.local
+config.local.lua
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.suo
+*.user
